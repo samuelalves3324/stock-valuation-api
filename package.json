@@ -1,0 +1,28 @@
+{
+  "name": "stock-valuation-api",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker API for Brazilian stock valuation",
+  "main": "worker.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": [
+    "cloudflare",
+    "worker",
+    "stock",
+    "valuation",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241127.0",
+    "typescript": "^5.7.2",
+    "wrangler": "^3.94.0"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2"
+  }
+}
